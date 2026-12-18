@@ -1,0 +1,14 @@
+/* Ajustes propios - NeuraPerú IA */
+:root { --marca: #6d28d9; }
+html { scroll-behavior: smooth; }
+body { background: #f8f9fa; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.text-marca { color: var(--marca); }
+.hero-img { height: clamp(230px, 40vw, 440px); object-fit: cover; }
+.tarjeta { transition: transform .25s, box-shadow .25s; }
+.tarjeta:hover { transform: translateY(-6px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12); }
+.avatar { width: 140px; height: 140px; object-fit: cover; }
+.img-flotante { width: 45%; max-width: 260px; }
+.lateral { top: 80px; }
+section[id], article[id] { scroll-margin-top: 80px; }
+@media (max-width: 575.98px) { .img-flotante { float: none !important; width: 100%; max-width: 100%; } }
